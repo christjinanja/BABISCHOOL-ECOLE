@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BABISCHOOL ECOLE - Application</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: #6A0DAD; /* violet */
+            padding: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav img {
+            height: 40px;
+            margin-right: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            background-color: #6A0DAD;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .cta-button {
+            background-color: white;
+            color: #6A0DAD;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .cta-button:hover {
+            background-color: #ddd;
+        }
+
+        .section-title {
+            color: #6A0DAD;
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        .section-subtitle {
+            color: #333;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border: 2px solid #6A0DAD22;
+        }
+
+        .section-content {
+            background-color: #ffffff;
+            border-left: 5px solid #6A0DAD;
+        }
+
+        footer {
+            background-color: #6A0DAD;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation Bar + LOGO -->
+<nav>
+    <!-- <img src="assets/logo.png" alt="Logo BABISCHOOL ECOLE"> -->
+    <a href="#presentation">Présentation</a>
+    <a href="#conditions">CGU</a>
+    <a href="#about">À propos</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section">
+    <h1 class="display-4">Découvrez BABISCHOOL ECOLE</h1>
+    <p class="section-subtitle">L'application dédiée aux établissements scolaires</p>
+    <button class="cta-button" onclick="window.location.href='#presentation'">En savoir plus</button>
+</section>
+
+<!-- PRÉSENTATION -->
+<section id="presentation" class="container text-center my-5 fade-in">
+    <h2 class="section-title">BABISCHOOL ECOLE, pourquoi ?</h2>
+    <p class="section-subtitle">Une application pour faciliter la communication entre l’école et les parents.</p>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card p-3">
+                <img src="assets/images/1.jpg" class="card-img-top" alt="">
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3">
+                <img src="assets/images/2.jpg" class="card-img-top" alt="">
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3">
+                <img src="assets/images/3.jpg" class="card-img-top" alt="">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONDITIONS GÉNÉRALES – MODIFIÉES -->
+<section id="conditions" class="container my-5">
+    <h2 class="section-title">🔹 Conditions Générales d’Utilisation (CGU)</h2>
+
+    <div class="section-content p-4">
+        <h4>1. Acceptation des conditions</h4>
+        <p>En accédant et en utilisant l’application <strong>BABISCHOOL ECOLE</strong>, l’utilisateur reconnaît avoir lu, compris et accepté sans réserve les présentes Conditions Générales d’Utilisation (CGU).
+        </p>
+
+        <h4>2. Objet de l’application</h4>
+        <p>BABISCHOOL ECOLE est un produit de l’entreprise <strong>IPLUS-CI</strong>, société de droit ivoirien basée à Abidjan, Yopougon Niangon, au capital social de 1 000 000 F CFA, enregistrée au CEPICI sous le numéro <em>CI-ABJ-03-2025-B13-05578</em>.</p>
+        <p>L’application permet aux établissements scolaires de communiquer en temps réel avec les parents :</p>
+        <ul>
+            <li>Emploi du temps</li>
+            <li>Solde de la scolarité</li>
+            <li>Présences aux cours</li>
+            <li>Évaluations</li>
+            <li>Notes et moyennes</li>
+            <li>Informations diverses</li>
+        </ul>
+
+        <h4>3. Accès et éligibilité</h4>
+        <p>a. Réservé aux administrations d’écoles partenaires.</p>
+        <p>b. Le chef d’établissement crée le compte principal et inscrit son personnel. Chaque agent se connecte ensuite via l’application.</p>
+
+        <h4>4. Engagements des utilisateurs</h4>
+        <ul>
+            <li>Fournir des informations exactes et à jour</li>
+            <li>Respecter les lois en vigueur</li>
+            <li>Respecter les valeurs promues par BABISCHOOL ECOLE</li>
+            <li>S’abstenir de piratage ou sabotage</li>
+            <li>Ne pas diffuser de contenus illicites</li>
+        </ul>
+
+        <h4>5. Création de compte</h4>
+        <p>Chaque utilisateur est responsable de la sécurité de son mot de passe.</p>
+
+        <h4>6. Protection des données personnelles</h4>
+        <p>Les données sont utilisées uniquement pour le suivi scolaire et ne sont jamais revendues.</p>
+
+        <h4>7. Procédure de suppression des données</h4>
+        <p>Pour demander la suppression de ses données, l’utilisateur envoie un mail à : <strong>iplusci@yahoo.com</strong></p>
+        <p>Délai maximum : 30 jours après vérification de l’identité.</p>
+
+        <h4>8. Propriété intellectuelle</h4>
+        <p>L’application est la propriété exclusive d’IPLUS-CI.</p>
+
+        <h4>9. Limitation de responsabilité</h4>
+        <p>IPLUS-CI ne peut être tenue responsable d’un mauvais usage ou de pannes externes.</p>
+
+        <h4>10. Modification des CGU</h4>
+        <p>Les CGU peuvent être modifiées à tout moment.</p>
+
+        <h4>11. Suspension et résiliation</h4>
+        <p>En cas de non-respect des CGU, l’accès peut être suspendu.</p>
+
+        <h4>12. Loi applicable</h4>
+        <p>Le droit ivoirien s’applique. Juridictions compétentes : Abidjan.</p>
+    </div>
+</section>
+
+<!-- À propos -->
+<section id="about" class="container my-5">
+    <h2 class="section-title">À propos</h2>
+    <div class="section-content p-4">
+        <p>BABISCHOOL ECOLE modernise la gestion scolaire et facilite la communication entre écoles et parents.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <a href="#conditions" class="text-white">Conditions Générales</a>
+    <p class="mt-2">&copy; 2025 IPLUS-CI. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
